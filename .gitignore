@@ -1,0 +1,6 @@
+# Directorio
+logs/
+temp/
+
+# Archivos
+.env
